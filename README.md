@@ -56,6 +56,12 @@ The goal is to make it easier to answer questions such as:
 | **Data storage** | Stores product information, store names, price observations and basket data. | PostgreSQL 16 · SQL |
 | **Automated checks** | Runs backend tests and builds the frontend when changes are pushed or a pull request is opened. | pytest · GitHub Actions · Node.js · npm |
 
+## 🛠️ Development status
+
+The core ETL, analytics API and frontend are present. Next steps focus on reproducible offline data, provenance, basket accuracy, scheduling verification and release polish. Retailer coverage remains constrained by source permissions and API access.
+
+[**View the completion plan and Codex instructions**](COMPLETION_PLAN.md)
+
 ## ✨ Features
 
 - **Historical price trends:** Explore recorded prices for a product across stores and see the percentage change from the previous observation.
